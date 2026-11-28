@@ -1,0 +1,13 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="hin",NAME="Hindi",DEFAULT=YES,AUTOSELECT=YES,URI="https://raw.githubusercontent.com/yemitr03/f92af72632cb6f0c/refs/heads/master/audio_0/github_playlist.m3u8?_cb=1795855344"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="tam",NAME="Tamil",DEFAULT=NO,AUTOSELECT=NO,URI="https://raw.githubusercontent.com/yemitr03/f92af72632cb6f0c/refs/heads/master/audio_1/github_playlist.m3u8?_cb=1795855344"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="tel",NAME="Telugu",DEFAULT=NO,AUTOSELECT=NO,URI="https://raw.githubusercontent.com/yemitr03/f92af72632cb6f0c/refs/heads/master/audio_2/github_playlist.m3u8?_cb=1795855344"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="eng",NAME="English",DEFAULT=NO,AUTOSELECT=NO,URI="https://raw.githubusercontent.com/yemitr03/f92af72632cb6f0c/refs/heads/master/audio_3/github_playlist.m3u8?_cb=1795855344"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="jpn",NAME="Japanese",DEFAULT=NO,AUTOSELECT=NO,URI="https://raw.githubusercontent.com/yemitr03/f92af72632cb6f0c/refs/heads/master/audio_4/github_playlist.m3u8?_cb=1795855344"
+#EXT-X-STREAM-INF:BANDWIDTH=400000,RESOLUTION=640x360,AUDIO="audio-group"
+https://raw.githubusercontent.com/yemitr03/f92af72632cb6f0c/refs/heads/master/360p/github_playlist_360p.m3u8?_cb=1795855344
+#EXT-X-STREAM-INF:BANDWIDTH=1500000,RESOLUTION=1280x720,AUDIO="audio-group"
+https://raw.githubusercontent.com/yemitr03/f92af72632cb6f0c/refs/heads/master/720p/github_playlist_720p.m3u8?_cb=1795855344
+#EXT-X-STREAM-INF:BANDWIDTH=3000000,RESOLUTION=1920x1080,AUDIO="audio-group"
+https://raw.githubusercontent.com/yemitr03/f92af72632cb6f0c/refs/heads/master/1080p/github_playlist_1080p.m3u8?_cb=1795855344
